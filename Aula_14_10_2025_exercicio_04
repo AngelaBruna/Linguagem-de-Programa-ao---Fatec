@@ -1,0 +1,36 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+int main(){
+    
+    int mat[6][6];
+    int lin, col;
+    
+    
+    for(int lin=0; lin<=5; lin++){
+        
+        for(int col=0; col<=5; col++){
+            
+            if (col==0 || col==5 || lin==0 || lin==5){
+                mat[lin][col]=1;
+    
+            }
+            else{
+                mat[lin][col]=0;
+            }
+        }
+    }
+        
+    
+    
+
+// exibição matrix 6x6 com linhas das bordas com 1
+    for(int lin=0; lin<=5; lin++){
+        for(int col=0; col<=5; col++){
+            printf("%i",mat[lin][col]);
+            printf("|");
+        }
+        printf("\n");
+    }
+
+}    
