@@ -1,0 +1,32 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+int main(){
+    
+    int mat[4][4];
+    int lin, col;
+    
+    
+    for(int lin=0; lin<=3; lin++){
+        
+        for(int col=0; col<=3; col++){
+            
+            mat[lin][col]=col*lin;
+        
+            
+        }
+    }
+        
+    
+    
+
+// exibição matrix 4x4 com tabuada
+    for(int lin=0; lin<=3; lin++){
+        for(int col=0; col<=3; col++){
+            printf("%i",mat[lin][col]);
+            printf("|");
+        }
+        printf("\n");
+    }
+
+}    
