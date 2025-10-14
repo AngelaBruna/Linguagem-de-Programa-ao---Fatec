@@ -1,0 +1,34 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+int main(){
+    
+    int mat[5][5];
+    int lin, col;
+    
+    
+    for(int lin=0; lin<=4; lin++){
+        
+        for(int col=0; col<=4; col++){
+            
+            if (lin == col|| lin + col == 5 - 1){
+                mat[lin][col]=1;
+            }
+            else{
+                mat[lin][col]=0;
+            }
+        }
+        
+    }
+    
+
+// exibição matrix 6x6 com diagonal 1 e inversa
+    for(int lin=0; lin<=4; lin++){
+        for(int col=0; col<=4; col++){
+            printf("%i",mat[lin][col]);
+            printf("|");
+        }
+        printf("\n");
+    }
+
+}    
