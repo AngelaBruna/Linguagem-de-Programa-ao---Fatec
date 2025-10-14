@@ -1,0 +1,21 @@
+//Carregar uma matriz 6x4 em némeros inteiros
+//digitados pelo usuario e posteriormente exibir a matriz
+
+#include<stdio.h>
+#include<stdlib.h>
+
+main(){
+    
+    int mat[6][4];
+    int lin, col;
+    
+    
+    for(int lin=0; lin<=5; lin++){
+        
+        for(int col=0; col<=3; col++){
+            printf("digite um número: ");
+            scanf("%i", &mat[lin][col]);
+        }
+    }
+    
+}
