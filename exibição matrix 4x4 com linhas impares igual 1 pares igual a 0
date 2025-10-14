@@ -1,0 +1,35 @@
+#include<stdio.h>
+#include<stdlib.h>
+
+int main(){
+    
+    int mat[4][4];
+    int lin, col;
+    
+    
+    for(int lin=0; lin<=3; lin++){
+        
+        for(int col=0; col<=3; col++){
+            
+            if (lin%2==0){
+                mat[lin][col]=0; 
+            }
+            else{
+                mat[lin][col]=1;
+            }
+        }
+    }
+        
+    
+    
+
+// exibição matrix 4x4 com linhas impares igual 1 pares igual a 0
+    for(int lin=0; lin<=3; lin++){
+        for(int col=0; col<=3; col++){
+            printf("%i",mat[lin][col]);
+            printf("|");
+        }
+        printf("\n");
+    }
+
+}    
