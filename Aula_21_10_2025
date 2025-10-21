@@ -1,0 +1,53 @@
+// Desenvolver uma função para posicionar o submarino
+//porta-avioes e o navio na matriz (tabuleiro)
+
+//A função  deve retonar 0(zero) para posicionamento incorreto 
+// e 1 par aposicionamento correto
+
+#include<stdio.h>
+#include<stdlib.h>
+
+int main(){
+    
+    int mat[5][5];
+    int lin, col;
+    
+    
+    for(int lin=0; lin<=4; lin++){
+        
+        for(int col=0; col<=4; col++){
+            
+            if (lin==col ){
+                mat[lin][col]=1;
+            }
+            else{
+                mat[lin][col]=0;
+            }
+        }
+        
+    }
+    
+//Tipos submarino, porta-avioes , navio na matrix e agua
+
+printf("1- Submarino");
+for(int lin=0; lin<=4; lin++){
+        for(int col=0; col<=4; col++){
+            printf("%i",mat[lin][col]);
+            printf("|");
+printf("2- Porta-avioes");
+printf("3- Navio na matrix");
+
+
+    
+
+//Exibição matrix 5x5 com função para posicionar o submarino
+//porta-avioes e o navio na matriz (tabuleiro)
+    for(int lin=0; lin<=4; lin++){
+        for(int col=0; col<=4; col++){
+            printf("%i",mat[lin][col]);
+            printf("|");
+        }
+        printf("\n");
+    }
+
+}    
